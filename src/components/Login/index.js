@@ -14,6 +14,7 @@ function Login(){
     const navigate = useNavigate()
     const [offBtn, setOffbtn] = useState(false)
     const [onText, setChange] = useState(false) 
+    axios.defaults.withCredentials = true;
     const onLoginSubmit = event => {
         event.preventDefault()
         axios.post('http://localhost:3000/auth/Login', {email, password})
