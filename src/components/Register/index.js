@@ -20,6 +20,7 @@ function Register(){
         const ongetpassword = onCheck ? 'text' : 'password'
 
         const navigate = useNavigate()
+        axios.defaults.withCredentials = true;
         const onRegisterSubmit = async (event) => {
             event.preventDefault()
             axios.post('http://localhost:3000/auth/Register',{email, password})
